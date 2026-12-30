@@ -59,3 +59,6 @@ Project Topic: Community Waste Management and Collection System in Sierra Leone.
 This project aims to promote cleaner communities through better waste reporting and collection management.
 
 Group 8 – Limkokwing University of Creative Technology, Sierra Leone Campus.
+## 5. Flowchart
+
+![Waste Management System Flowchart](flowchart.png)
